@@ -16,7 +16,7 @@ JSON-Server Vercel Deployment URL: https://boki-passport-json-server.vercel.app/
 
 # Deployment Link
 Deployed on **Azure VM**  
-Link: https://20-191-146-137.sslip.io/
+Link: ~~https://20-191-146-137.sslip.io/~~
 
 
 ## BACKEND USAGE
