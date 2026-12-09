@@ -42,3 +42,8 @@ mock only serves the levels, exams, courses and badges lists.
 
 A new account can also be created from the register page — it starts with
 ROLE_USER, no badges and level 1.
+
+# Preview Screenshot
+<img width="1850" height="936" alt="image" src="https://github.com/user-attachments/assets/fe5b2f47-0037-4d92-9d12-76bc4bdfb90f" />
+<img width="1852" height="930" alt="image" src="https://github.com/user-attachments/assets/54d873d4-f4dd-4f6f-a05a-5d0cbda2f9d5" />
+
